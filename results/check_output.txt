@@ -1,0 +1,24 @@
+== 1. ver20191231: adm_cd2 2826051500 (검암경서동) appears twice
+        adm_nm    adm_cd2    km2
+인천광역시 서구 검암경서동 2826051500 15.353
+인천광역시 서구 검암경서동 2826051500  0.459
+   small part bounds (EPSG:4326): [126.55571  37.57025 126.57116  37.57886]
+
+== 2. that 0.46 km2 part is covered up to ver20191231 and by nothing from ver20200101 on
+   20191001: geojson covered 1.000, parquet covered 1.000
+   20191231: geojson covered 1.000, parquet covered 1.000
+   20200101: geojson covered 0.000, parquet covered 0.000
+   20231231: geojson covered 0.000, parquet covered 0.000
+   20261001: geojson covered 0.000, parquet covered 0.000
+   nearest polygon in ver20261001 is 808 m away
+
+== 3. duplicate codes in the parquet files
+   emd_19901231.parquet [['2229063000', '송현1동'], ['2229063000', '송현본동']]
+   emd_20191231.parquet [['2826051500', '검암경서동'], ['2826051500', '검암경서동']]
+   sgg_20001231.parquet [['43760', '괴산군'], ['43760', '증평출장소']]
+   sgg_20011231.parquet [['43760', '괴산군'], ['43760', '증평출장소']]
+   sgg_20021231.parquet [['43760', '괴산군'], ['43760', '증평출장소']]
+
+== 4. ver20261001 (latest) summary
+   features 3559 invalid 0 dup adm_cd2 0 dup adm_cd 0
+   overlapping pairs > 1 m2: 5  largest overlap m2: 707.1
