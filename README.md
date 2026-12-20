@@ -1,3 +1,5 @@
+[한국어](README.md) | [English](README.en.md) | [简体中文](README.zh.md)
+
 # admdongkor 데이터 품질 점검
 
 [vuski/admdongkor](https://github.com/vuski/admdongkor)(대한민국 행정동 경계 데이터)의 62개 시점 GeoJSON과 parquet(원본·light)을 전부 점검한 스크립트와 결과입니다. 점검 기준 커밋은 `source_commit.txt`(master 078ef4a, 2026-12-12)이고, 사용한 라이브러리 버전은 `environment.txt`에 있습니다.
